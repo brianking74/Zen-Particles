@@ -1,0 +1,8 @@
+{
+  "name": "ZenParticles 3D",
+  "description": "Real-time interactive 3D particle system controlled by hand gestures via Gemini Live API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
